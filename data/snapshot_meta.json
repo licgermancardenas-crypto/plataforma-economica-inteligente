@@ -1,7 +1,7 @@
 {
-  "generado": "2026-11-27T20:48:38Z",
-  "observaciones": 53081,
-  "ultima_obs": "2026-11-27",
+  "generado": "2026-11-28T19:39:52Z",
+  "observaciones": 53086,
+  "ultima_obs": "2026-11-28",
   "series": {
     "base_monetaria": {
       "obs": 7605,
@@ -84,9 +84,9 @@
       "hasta": "2026-09-01"
     },
     "riesgo_pais": {
-      "obs": 7754,
+      "obs": 7755,
       "desde": "1999-01-22",
-      "hasta": "2026-11-26"
+      "hasta": "2026-11-27"
     },
     "tamar_priv": {
       "obs": 518,
@@ -99,24 +99,24 @@
       "hasta": "2026-11-27"
     },
     "usd_blue": {
-      "obs": 5808,
+      "obs": 5809,
       "desde": "2011-01-03",
-      "hasta": "2026-11-27"
+      "hasta": "2026-11-28"
     },
     "usd_ccl": {
-      "obs": 5078,
+      "obs": 5079,
       "desde": "2013-01-02",
-      "hasta": "2026-11-27"
+      "hasta": "2026-11-28"
     },
     "usd_mep": {
-      "obs": 2952,
+      "obs": 2953,
       "desde": "2018-10-29",
-      "hasta": "2026-11-27"
+      "hasta": "2026-11-28"
     },
     "usd_oficial": {
-      "obs": 5808,
+      "obs": 5809,
       "desde": "2011-01-03",
-      "hasta": "2026-11-27"
+      "hasta": "2026-11-28"
     }
   }
 }
