@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-10T02:42:49Z",
-  "observaciones": 53157,
-  "ultima_obs": "2026-12-09",
+  "generado": "2026-12-11T05:28:31Z",
+  "observaciones": 53167,
+  "ultima_obs": "2026-12-10",
   "series": {
     "base_monetaria": {
-      "obs": 7611,
+      "obs": 7612,
       "desde": "1996-01-02",
-      "hasta": "2026-12-03"
+      "hasta": "2026-12-04"
     },
     "cpi_eeuu": {
-      "obs": 441,
+      "obs": 442,
       "desde": "1990-01-01",
-      "hasta": "2026-10-01"
+      "hasta": "2026-11-01"
     },
     "desempleo": {
       "obs": 92,
@@ -69,9 +69,9 @@
       "hasta": "2026-10-01"
     },
     "reservas": {
-      "obs": 7611,
+      "obs": 7612,
       "desde": "1996-01-02",
-      "hasta": "2026-12-03"
+      "hasta": "2026-12-04"
     },
     "resultado_financiero": {
       "obs": 129,
@@ -84,39 +84,39 @@
       "hasta": "2026-09-01"
     },
     "riesgo_pais": {
-      "obs": 7762,
+      "obs": 7763,
       "desde": "1999-01-22",
-      "hasta": "2026-12-08"
-    },
-    "tamar_priv": {
-      "obs": 524,
-      "desde": "2024-10-01",
-      "hasta": "2026-12-04"
-    },
-    "tc_mayorista": {
-      "obs": 6067,
-      "desde": "2002-03-04",
       "hasta": "2026-12-09"
     },
+    "tamar_priv": {
+      "obs": 525,
+      "desde": "2024-10-01",
+      "hasta": "2026-12-09"
+    },
+    "tc_mayorista": {
+      "obs": 6068,
+      "desde": "2002-03-04",
+      "hasta": "2026-12-10"
+    },
     "usd_blue": {
-      "obs": 5819,
+      "obs": 5820,
       "desde": "2011-01-03",
-      "hasta": "2026-12-08"
+      "hasta": "2026-12-09"
     },
     "usd_ccl": {
-      "obs": 5089,
+      "obs": 5090,
       "desde": "2013-01-02",
-      "hasta": "2026-12-08"
+      "hasta": "2026-12-09"
     },
     "usd_mep": {
-      "obs": 2963,
+      "obs": 2964,
       "desde": "2018-10-29",
-      "hasta": "2026-12-08"
+      "hasta": "2026-12-09"
     },
     "usd_oficial": {
-      "obs": 5819,
+      "obs": 5820,
       "desde": "2011-01-03",
-      "hasta": "2026-12-08"
+      "hasta": "2026-12-09"
     }
   }
 }
