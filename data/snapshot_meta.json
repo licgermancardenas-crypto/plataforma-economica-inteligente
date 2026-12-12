@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-11T05:28:31Z",
-  "observaciones": 53167,
-  "ultima_obs": "2026-12-10",
+  "generado": "2026-12-12T05:21:45Z",
+  "observaciones": 53180,
+  "ultima_obs": "2026-12-11",
   "series": {
     "base_monetaria": {
-      "obs": 7612,
+      "obs": 7613,
       "desde": "1996-01-02",
-      "hasta": "2026-12-04"
+      "hasta": "2026-12-09"
     },
     "cpi_eeuu": {
       "obs": 442,
@@ -69,9 +69,9 @@
       "hasta": "2026-10-01"
     },
     "reservas": {
-      "obs": 7612,
+      "obs": 7613,
       "desde": "1996-01-02",
-      "hasta": "2026-12-04"
+      "hasta": "2026-12-09"
     },
     "resultado_financiero": {
       "obs": 129,
@@ -84,39 +84,39 @@
       "hasta": "2026-09-01"
     },
     "riesgo_pais": {
-      "obs": 7763,
+      "obs": 7764,
       "desde": "1999-01-22",
-      "hasta": "2026-12-09"
-    },
-    "tamar_priv": {
-      "obs": 525,
-      "desde": "2024-10-01",
-      "hasta": "2026-12-09"
-    },
-    "tc_mayorista": {
-      "obs": 6068,
-      "desde": "2002-03-04",
       "hasta": "2026-12-10"
     },
+    "tamar_priv": {
+      "obs": 526,
+      "desde": "2024-10-01",
+      "hasta": "2026-12-10"
+    },
+    "tc_mayorista": {
+      "obs": 6069,
+      "desde": "2002-03-04",
+      "hasta": "2026-12-11"
+    },
     "usd_blue": {
-      "obs": 5820,
+      "obs": 5822,
       "desde": "2011-01-03",
-      "hasta": "2026-12-09"
+      "hasta": "2026-12-11"
     },
     "usd_ccl": {
-      "obs": 5090,
+      "obs": 5092,
       "desde": "2013-01-02",
-      "hasta": "2026-12-09"
+      "hasta": "2026-12-11"
     },
     "usd_mep": {
-      "obs": 2964,
+      "obs": 2966,
       "desde": "2018-10-29",
-      "hasta": "2026-12-09"
+      "hasta": "2026-12-11"
     },
     "usd_oficial": {
-      "obs": 5820,
+      "obs": 5822,
       "desde": "2011-01-03",
-      "hasta": "2026-12-09"
+      "hasta": "2026-12-11"
     }
   }
 }
