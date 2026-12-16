@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-16T05:40:22Z",
-  "observaciones": 53206,
-  "ultima_obs": "2026-12-15",
+  "generado": "2026-12-16T20:52:04Z",
+  "observaciones": 53216,
+  "ultima_obs": "2026-12-16",
   "series": {
     "base_monetaria": {
-      "obs": 7615,
+      "obs": 7616,
       "desde": "1996-01-02",
-      "hasta": "2026-12-11"
+      "hasta": "2026-12-14"
     },
     "cpi_eeuu": {
       "obs": 442,
@@ -39,9 +39,9 @@
       "hasta": "2026-09-01"
     },
     "inflacion_mensual": {
-      "obs": 1004,
+      "obs": 1005,
       "desde": "1943-03-01",
-      "hasta": "2026-10-01"
+      "hasta": "2026-11-01"
     },
     "intereses_netos": {
       "obs": 129,
@@ -69,9 +69,9 @@
       "hasta": "2026-10-01"
     },
     "reservas": {
-      "obs": 7615,
+      "obs": 7616,
       "desde": "1996-01-02",
-      "hasta": "2026-12-11"
+      "hasta": "2026-12-14"
     },
     "resultado_financiero": {
       "obs": 129,
@@ -84,39 +84,39 @@
       "hasta": "2026-09-01"
     },
     "riesgo_pais": {
-      "obs": 7766,
+      "obs": 7767,
       "desde": "1999-01-22",
-      "hasta": "2026-12-14"
+      "hasta": "2026-12-15"
     },
     "tamar_priv": {
-      "obs": 528,
+      "obs": 529,
       "desde": "2024-10-01",
-      "hasta": "2026-12-14"
+      "hasta": "2026-12-15"
     },
     "tc_mayorista": {
-      "obs": 6071,
+      "obs": 6072,
       "desde": "2002-03-04",
-      "hasta": "2026-12-15"
+      "hasta": "2026-12-16"
     },
     "usd_blue": {
-      "obs": 5826,
+      "obs": 5827,
       "desde": "2011-01-03",
-      "hasta": "2026-12-15"
+      "hasta": "2026-12-16"
     },
     "usd_ccl": {
-      "obs": 5096,
+      "obs": 5097,
       "desde": "2013-01-02",
-      "hasta": "2026-12-15"
+      "hasta": "2026-12-16"
     },
     "usd_mep": {
-      "obs": 2970,
+      "obs": 2971,
       "desde": "2018-10-29",
-      "hasta": "2026-12-15"
+      "hasta": "2026-12-16"
     },
     "usd_oficial": {
-      "obs": 5826,
+      "obs": 5827,
       "desde": "2011-01-03",
-      "hasta": "2026-12-15"
+      "hasta": "2026-12-16"
     }
   }
 }
