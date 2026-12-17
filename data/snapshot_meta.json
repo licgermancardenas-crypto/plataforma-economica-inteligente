@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T20:52:04Z",
-  "observaciones": 53216,
+  "generado": "2026-12-17T17:45:05Z",
+  "observaciones": 53217,
   "ultima_obs": "2026-12-16",
   "series": {
     "base_monetaria": {
@@ -84,9 +84,9 @@
       "hasta": "2026-09-01"
     },
     "riesgo_pais": {
-      "obs": 7767,
+      "obs": 7768,
       "desde": "1999-01-22",
-      "hasta": "2026-12-15"
+      "hasta": "2026-12-16"
     },
     "tamar_priv": {
       "obs": 529,
