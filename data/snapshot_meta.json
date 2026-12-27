@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-26T17:27:28Z",
-  "observaciones": 53284,
-  "ultima_obs": "2026-12-25",
+  "generado": "2026-12-27T17:52:04Z",
+  "observaciones": 53288,
+  "ultima_obs": "2026-12-26",
   "series": {
     "base_monetaria": {
       "obs": 7622,
@@ -99,24 +99,24 @@
       "hasta": "2026-12-24"
     },
     "usd_blue": {
-      "obs": 5836,
+      "obs": 5837,
       "desde": "2011-01-03",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-26"
     },
     "usd_ccl": {
-      "obs": 5106,
+      "obs": 5107,
       "desde": "2013-01-02",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-26"
     },
     "usd_mep": {
-      "obs": 2980,
+      "obs": 2981,
       "desde": "2018-10-29",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-26"
     },
     "usd_oficial": {
-      "obs": 5836,
+      "obs": 5837,
       "desde": "2011-01-03",
-      "hasta": "2026-12-25"
+      "hasta": "2026-12-26"
     }
   }
 }
